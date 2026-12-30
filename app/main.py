@@ -2,6 +2,7 @@ from fastapi import FastAPI
 
 from app.api.router import api_router
 from app.core.config import settings
+from app import models as _models  # noqa: F401
 
 
 app = FastAPI(
